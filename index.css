@@ -1,0 +1,33 @@
+:root{
+    --login-primary-colo: #3a68b7
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--login-primary-colo);
+}
+
+.form{
+    width: 80%;
+    max-width: 32rem;
+    background-color: white;
+
+}
+
+.fieldset{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+
+}
+.titulologin{
+  padding-top: 2.5rem;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: 2rem;
+  color: var(--login-primary-colo);
+}
