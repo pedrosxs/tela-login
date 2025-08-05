@@ -1,0 +1,52 @@
+:root{
+    --login-primary-colo: #3a68b7
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--login-primary-colo);
+    font-family: "Roboto", sans-serif;
+}
+
+.form{
+    width: 80%;
+    max-width: 32rem;
+    background-color: white;
+
+}
+
+.fieldset{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+
+}
+.titulologin{
+  padding-top: 2.5rem;
+  
+  font-weight: 300;
+  font-size: 2rem;
+  color: var(--login-primary-colo);
+}
+.label{
+    font-size: .8rem;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+.input{
+    padding: .5rem 0;
+    font-size: 1.2rem;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid var(--login-primary-colo);
+    margin-bottom: .8rem;
+    outline: none;
+    transition: paddin-left .1s;
+}
+.input:focus{
+    outline: 2px solid var(--login-primary-colo);
+}
